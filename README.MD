@@ -71,18 +71,13 @@ Para encurtar uma URL, você deve enviar uma requisição **POST** para o endpoi
 {
   "urlOriginal" : "https://github.com/lumo4k/encurtador-de-link",
   "customAlias" : "github-projeto-encurtador"
-  
 }
 ```
 <br>
-Se preferir usar via Terminal (**cURL**):
+Se preferir usar via Terminal Windows (**cURL**):
 
-```bash
-{
-  curl -X POST http://localhost:8080/encurtamento \
-   -H "Content-Type: application/json" \
-   -d '{"urlOriginal": "https://github.com/lumo4k/encurtador-de-link", "customAlias": "github-projeto-encurtador"}'
-}
+```cmd
+  curl.exe -X POST http://localhost:8080/encurtar -H "Content-Type: application/json" -d '{\"urlOriginal\": \"https://github.com\", \"customAlias\": \"teste com espaco\"}'
 ```
 
 ## 🔌 Endpoints da API
