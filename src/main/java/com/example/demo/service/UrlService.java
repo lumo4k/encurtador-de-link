@@ -13,7 +13,7 @@ public class UrlService {
     @Autowired
     private UrlRepository urlRepository;
 
-    public UrlMapping encurstarUrlm (String originalUrl, String customAlias) {
+    public UrlMapping encurtarUrl(String originalUrl, String customAlias) {
         String codigoFinal;
 
         if (customAlias != null && !customAlias.isEmpty()) {
