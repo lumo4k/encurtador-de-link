@@ -18,7 +18,7 @@ public class UrlService {
 
         if (customAlias != null && !customAlias.isEmpty()) {
             if (urlRepository.findByShortCode(customAlias).isPresent()) {
-                throw new IllegalArgumentException("This code is already in use! Please, choose another one.");
+                throw new IllegalArgumentException("O código já está em uso, por favor escolha outro.");
             }
             codigoFinal = customAlias.trim().replaceAll("\\s", "-");
         } else {
