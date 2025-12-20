@@ -20,7 +20,7 @@ public class UrlService {
             if (urlRepository.findByShortCode(customAlias).isPresent()) {
                 throw new IllegalArgumentException("This code is already in use! Please, choose another one.");
             }
-            codigoFinal = customAlias;
+            codigoFinal = customAlias.trim().replaceAll("\\s", "-");
         } else {
             codigoFinal = UUID.randomUUID().toString().substring(0,6);
         }

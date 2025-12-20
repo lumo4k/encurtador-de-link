@@ -3,6 +3,7 @@ package com.example.demo.controller;
 import com.example.demo.dto.EncurtadorRequest;
 import com.example.demo.entities.UrlMapping;
 import com.example.demo.service.UrlService;
+import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -17,7 +18,7 @@ public class UrlController {
     private UrlService urlService;
 
     @PostMapping("/encurtar")
-    public ResponseEntity<Object> encurtar (@RequestBody EncurtadorRequest request) {
+    public ResponseEntity<Object> encurtar (@RequestBody @Valid EncurtadorRequest request) {
         try {
             UrlMapping result = urlService.encurtarUrl(request.getOriginalUrl(), request.getCustomAlias());
 
