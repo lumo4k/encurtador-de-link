@@ -20,7 +20,7 @@ public class UrlController {
     @PostMapping("/encurtar")
     public ResponseEntity<Object> encurtar (@RequestBody @Valid EncurtadorRequest request) {
         try {
-            UrlMapping result = urlService.encurtarUrl(request.getOriginalUrl(), request.getCustomAlias());
+            UrlMapping result = urlService.encurtarUrl(request.getOriginalUrl(), request.getShortcode());
 
             return ResponseEntity.ok(result);
         } catch (IllegalArgumentException e) {

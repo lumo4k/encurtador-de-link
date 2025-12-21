@@ -4,7 +4,7 @@
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ## 📖 Sobre o Projeto
 
@@ -70,14 +70,14 @@ Para encurtar uma URL, você deve enviar uma requisição **POST** para o endpoi
 ```json
 {
   "urlOriginal" : "https://github.com/lumo4k/encurtador-de-link",
-  "customAlias" : "github-projeto-encurtador"
+  "shortcode" : "github-projeto-encurtador"
 }
 ```
 <br>
 Se preferir usar via Terminal Windows (**cURL**):
 
 ```cmd
-  curl.exe -X POST http://localhost:8080/encurtar -H "Content-Type: application/json" -d '{\"urlOriginal\": \"https://github.com\", \"customAlias\": \"teste com espaco\"}'
+  curl.exe -X POST http://localhost:8080/encurtar -H "Content-Type: application/json" -d '{\"urlOriginal\": \"https://github.com\", \"shortcode\": \"teste-github\"}'
 ```
 
 ## 🔌 Endpoints da API
@@ -89,6 +89,6 @@ Se preferir usar via Terminal Windows (**cURL**):
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **@luanlumo**.
+Desenvolvido por **@fxlumo**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luanrsa)
